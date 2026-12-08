@@ -57,7 +57,7 @@ The finite-radius correction is
 $$
 V_{\mathrm{mix}}(r)\ge
 \frac{\pi^2(1+\cos r)^2}{16\sin r}+0.0249,
-\qquad 0<r\le10^{-5}.
+\qquad 0 < r\le10^{-5}.
 $$
 
 The continuous state/rate relaxation satisfies
