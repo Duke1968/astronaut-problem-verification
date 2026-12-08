@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript, Sharp Geometric Bounds for the Astronaut Problem, and identify the exact Git commit used for verification."
+type: software
+title: "Verification material for Sharp Geometric Bounds for the Astronaut Problem"
+authors:
+  - family-names: Du
+    given-names: Donglei
+    affiliation: "Faculty of Management, University of New Brunswick"
+    orcid: "https://orcid.org/0000-0003-0111-8572"
+version: "2026.12.08"
+date-released: 2026-12-08
+repository-code: "https://github.com/Duke1968/astronaut-problem-verification"
+abstract: "Exact input data, independent Python verification programs, and directed interval outputs for common-route and independent-route bounds in the astronaut problem."
